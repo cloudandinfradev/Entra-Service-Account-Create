@@ -1,0 +1,5 @@
+# Run logs written next to the script (contain account and domain names)
+/EntraSyncConnector-*.log
+
+# Microsoft's module, copied from the Entra Connect server; not distributed in this repo
+/ADSyncConfig.psm1
