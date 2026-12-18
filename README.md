@@ -1,4 +1,4 @@
-# entrasyncadsacreate
+# EntraSync Connect Account Create
 
 Creates the AD DS connector account for Microsoft Entra Connect Sync in one domain and grants the permissions it needs, without Enterprise Admin rights.
 
